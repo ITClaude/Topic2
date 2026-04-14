@@ -1,0 +1,5 @@
+variable,median_rotation_yes,median_rotation_no,u_statistic,p_value
+Landholding_sqm_num,900.0,800.0,4275.5,0.06731945409161866
+Reported_Yield_Kg_num,200.0,300.0,2516.5,0.004135978918352943
+Planting_Delay_Days_num,15.0,14.0,4396.5,0.026087108958586503
+Loss_Value_FRW_num,60000.0,100000.0,2397.5,0.014541945238451454

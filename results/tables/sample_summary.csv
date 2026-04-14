@@ -1,0 +1,10 @@
+metric,value
+valid_survey_rows,240.0
+blank_trailing_rows_removed,29.0
+rotation_reduced_yes_share,0.14583333333333334
+advisory_access_yes_share,0.08333333333333333
+ik_indicator_yes_share,0.5416666666666666
+severe_or_very_severe_loss_share,0.9279661016949152
+median_landholding_sqm,800.0
+median_reported_yield_kg,250.0
+median_loss_value_frw,100000.0

@@ -1,0 +1,4 @@
+metric,value
+cv_rmse_log_loss,0.4763499026893759
+cv_mae_log_loss,0.35322764585521504
+cv_r2_log_loss,0.1754068327965988

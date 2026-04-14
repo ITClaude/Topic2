@@ -1,0 +1,30 @@
+variable,category,count,share
+Sector,Gashora,120,0.5
+Sector,Mayange,119,0.49583333333333335
+Sector,Lilima,1,0.004166666666666667
+Education_Level_std,Primary,201,0.8375
+Education_Level_std,No formal education,23,0.09583333333333334
+Education_Level_std,Secondary,15,0.0625
+Education_Level_std,University,1,0.004166666666666667
+Perceived_Risk,High,225,0.9375
+Perceived_Risk,Moderate,12,0.05
+Perceived_Risk,Very High,3,0.0125
+geo_risk_std,Moderate risk zone,165,0.6875
+geo_risk_std,High risk zone,75,0.3125
+Use of IK_Moisture_Indicator,Yes,130,0.5416666666666666
+Use of IK_Moisture_Indicator,No,110,0.4583333333333333
+Rotation_Reduced,No,205,0.8541666666666666
+Rotation_Reduced,Yes,35,0.14583333333333334
+Type of fertilizers,DAP&UREA,127,0.5291666666666667
+Type of fertilizers,No Fertilisers,93,0.3875
+Type of fertilizers,Mineral Fertiliser,20,0.08333333333333333
+Seed_Type_std,Hybrid&Local Variety,180,0.75
+Seed_Type_std,Hybrid,37,0.15416666666666667
+Seed_Type_std,Local Variety,23,0.09583333333333334
+Advisory_Access_Binary,No,220,0.9166666666666666
+Advisory_Access_Binary,Yes,20,0.08333333333333333
+Severity of loss,Severe,215,0.8958333333333334
+Severity of loss,Minor,10,0.041666666666666664
+Severity of loss,Moderate,7,0.029166666666666667
+Severity of loss,Very severe,4,0.016666666666666666
+Severity of loss,Missing,4,0.016666666666666666

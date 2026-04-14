@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Notebook and local artifacts
+.ipynb_checkpoints/
+
+# Keep generated results if desired; uncomment to ignore
+# results/tables/*.csv
+# results/tables/*.json

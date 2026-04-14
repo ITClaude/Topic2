@@ -1,0 +1,13 @@
+{
+  "raw_rows": 269,
+  "valid_rows_used_for_analysis": 240,
+  "blank_trailing_rows_removed": 29,
+  "columns": 55,
+  "notes": [
+    "CSV loaded with cp1252 encoding.",
+    "Trailing blank rows were removed before analysis.",
+    "Area values containing ha were converted to square meters.",
+    "Yield values containing Ton were converted to kilograms.",
+    "Paper figures were extracted directly from the manuscript DOCX."
+  ]
+}

@@ -1,0 +1,8 @@
+metric,value
+holdout_accuracy,0.75
+holdout_precision,0.0
+holdout_recall,0.0
+holdout_f1,0.0
+holdout_roc_auc,0.6949891067538126
+holdout_balanced_accuracy,0.4411764705882353
+holdout_test_n,60.0
