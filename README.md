@@ -1,20 +1,20 @@
 # Impact of Climate Variability on Crop Selection and Rotation Practices
 ## Evidence from Bugesera District, Rwanda
 
-## Overview
-This repository contains the data, Python scripts, figures, and summary outputs for the study **“Impact of Climate Variability on Crop Selection and Rotation Practices in Semi-Arid Zones.”** The analysis uses survey data from smallholder farmers in Bugesera District, Rwanda, to examine how climate variability influences crop choice, crop rotation decisions, and related adaptation practices.
+## Project Overview
+This repository contains the dataset, Python scripts, generated figures, tables, and summary outputs for the study **“Impact of Climate Variability on Crop Selection and Rotation Practices in Semi-Arid Zones.”** The analysis is based on survey data collected from smallholder farmers in Bugesera District, Rwanda, and examines how climate variability shapes crop selection, crop rotation, and related adaptation practices.
 
 ## Study Objectives
-This project is designed to:
-- assess how climate variability affects crop selection and crop rotation practices;
-- identify socioeconomic and environmental factors linked to farmer decision-making;
-- generate descriptive, statistical, and modelling outputs from the survey data; and
-- provide a transparent and reproducible workflow for climate-smart agriculture research.
+The project aims to:
+- assess the effect of climate variability on crop selection and crop rotation practices;
+- identify socioeconomic and environmental factors associated with farmer decision-making;
+- generate descriptive, inferential, and predictive outputs from the survey data; and
+- provide a clear and reproducible workflow for climate-smart agriculture research.
 
 ## Dataset
-The dataset is a cross-sectional farmer survey collected in Bugesera District, Rwanda. It includes variables related to:
+The repository uses a cross-sectional farmer survey from Bugesera District, Rwanda. The dataset includes variables on:
 - household and demographic characteristics;
-- farm size and input use;
+- farm size and agricultural inputs;
 - perceived and geospatial climate risk;
 - yield and loss outcomes; and
 - adaptation responses such as crop rotation and advisory access.
@@ -24,7 +24,7 @@ The dataset is a cross-sectional farmer survey collected in Bugesera District, R
 
 ## Repository Structure
 ```text
-Results/
+Final/
 ├── README.md
 ├── requirements.txt
 ├── results_summary.md
@@ -44,57 +44,57 @@ Results/
 
 ## Analysis Workflow
 ### 1. Data cleaning and preparation
-`src/01_data_quality_and_cleaning.py`:
-- removes blank or invalid rows;
-- standardises text-based entries;
+`src/01_data_quality_and_cleaning.py`
+- removes blank or invalid records;
+- standardises text-based responses;
 - parses numeric values from mixed-format fields;
-- converts landholding and yield fields into usable numeric formats; and
-- saves a cleaned preview plus a data quality audit to `results/tables/`.
+- converts landholding and yield variables into usable numeric formats; and
+- saves cleaned previews and a data quality audit in `results/tables/`.
 
 ### 2. Descriptive and inferential analysis
-`src/02_descriptive_analysis.py`:
-- reports row counts and sector distribution;
-- builds crosstabs for selected categorical relationships; and
+`src/02_descriptive_analysis.py`
+- reports row counts and sector distributions;
+- creates crosstabs for selected categorical relationships; and
 - performs chi-square and Mann–Whitney tests for key comparisons.
 
 ### 3. Predictive modelling
-`src/03_models.py`:
+`src/03_models.py`
 - engineers cleaned numerical and binary variables;
-- prepares categorical and numerical features using preprocessing pipelines;
+- prepares categorical and numerical predictors through preprocessing pipelines;
 - trains a Random Forest classifier for reduced crop rotation; and
-- evaluates feature importance using permutation importance.
+- evaluates model performance and feature importance.
 
 ## Main Outputs
-The repository already includes generated outputs under `results/`, including:
+Pre-generated outputs are included in `results/` for easy review. These include:
 - descriptive tables;
-- model metrics;
 - statistical test summaries;
-- research figures for reporting; and
-- a short analytical summary in `results_summary.md`.
+- model performance metrics;
+- publication-style figures; and
+- a concise interpretation in `results_summary.md`.
 
 ## Key Results Snapshot
-From the included outputs:
-- 240 valid observations were used for analysis;
-- reduced crop rotation was reported by 14.6% of respondents;
-- advisory access was low at 8.3%;
-- severe agricultural loss was highly prevalent at 92.8%; and
-- the crop rotation classifier reported a cross-validated ROC-AUC of 0.808.
+Based on the included outputs:
+- **240** valid observations were analysed;
+- **14.6%** of respondents reported reduced crop rotation;
+- **8.3%** reported access to advisory services;
+- **92.8%** reported severe agricultural loss; and
+- the crop rotation classifier achieved a cross-validated **ROC-AUC of 0.808**.
 
 ## Installation
-Install the required packages with either of the following:
+Install the required packages with:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-or
+Alternatively, install the core dependencies manually:
 
 ```bash
 pip install pandas numpy scipy scikit-learn Pillow
 ```
 
 ## How to Run
-From the project root, run the scripts in this order:
+From the project root, run the scripts in the following order:
 
 ```bash
 python src/01_data_quality_and_cleaning.py
@@ -102,18 +102,19 @@ python src/02_descriptive_analysis.py
 python src/03_models.py
 ```
 
-## Expected Generated Files
-Running the scripts will create or refresh files in `results/tables/`, such as:
-- cleaned dataset previews;
+## Expected Outputs
+Running the scripts will generate or refresh files in `results/tables/` and `results/figures/`, including:
+- cleaned data previews;
 - data quality audit files;
-- descriptive summaries; and
-- model evaluation outputs.
+- descriptive statistics;
+- crosstab outputs and statistical test summaries; and
+- model evaluation and feature importance outputs.
 
 ## Notes
 - The analysis is based on cross-sectional survey data.
-- Some variables require parsing because numeric values are stored in mixed text formats.
-- File paths in the scripts are relative, so the project should be run from the repository root.
-- The `results/` folder contains pre-generated outputs for convenience and reporting.
+- Some fields require parsing because numeric values are stored in mixed text formats.
+- File paths in the scripts are relative, so commands should be run from the repository root.
+- The `results/` directory already contains generated outputs for convenience.
 
 ## Acknowledgement
-This work recognises the contribution of participating farmers in Bugesera District and the academic and research context supporting the study.
+This work recognises the contribution of participating farmers in Bugesera District and the wider academic and research context supporting the study.
